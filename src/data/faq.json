@@ -1,0 +1,27 @@
+[
+  {
+    "id": "import-video",
+    "question": "Can I import a video by link?",
+    "answer": "Yes, for analysis and re-assembly."
+  },
+  {
+    "id": "ai-voiceover",
+    "question": "AI voiceover?",
+    "answer": "Yes, multiple voices and avatars."
+  },
+  {
+    "id": "reels-shorts",
+    "question": "Reels/Shorts support?",
+    "answer": "Yes, 9:16 and 16:9 presets."
+  },
+  {
+    "id": "team-features",
+    "question": "Team features?",
+    "answer": "Templates, library, roles."
+  },
+  {
+    "id": "analytics",
+    "question": "Analytics?",
+    "answer": "Basic publishing metrics."
+  }
+]

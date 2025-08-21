@@ -1,0 +1,9 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#F4F4F5"/>
+  <!-- Center play button -->
+  <circle cx="960" cy="540" r="80" fill="#7C3AED"/>
+  <polygon points="930,510 990,540 930,570" fill="white"/>
+  <!-- Title text -->
+  <text x="960" y="660" text-anchor="middle" fill="#7C3AED" font-family="Arial" font-size="48" font-weight="bold">Reelza.ai</text>
+  <text x="960" y="720" text-anchor="middle" fill="#6B7280" font-family="Arial" font-size="32">Watch 60s demo</text>
+</svg>

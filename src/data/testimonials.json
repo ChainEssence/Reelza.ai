@@ -1,0 +1,27 @@
+{
+  "title": "What teams say",
+  "subhead": "Real results from real workflows",
+  "items": [
+    {
+      "quote": "From brief to post in 14 minutes. Our cadence doubled.",
+      "name": "Ava Kim",
+      "title": "Content Lead",
+      "company": "Northwave",
+      "metrics": ["×2 posts/wk"]
+    },
+    {
+      "quote": "One pipeline, zero chaos. Editing time down 48% without burning the team.",
+      "name": "Diego Santos",
+      "title": "Head of Growth",
+      "company": "Alta",
+      "metrics": ["−48% time"]
+    },
+    {
+      "quote": "Brand-clean outputs every time. We ship daily and stay consistent.",
+      "name": "Mira Patel",
+      "title": "Studio Producer",
+      "company": "Orbit",
+      "metrics": ["+27% engagement"]
+    }
+  ]
+}

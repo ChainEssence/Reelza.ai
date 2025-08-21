@@ -1,0 +1,36 @@
+{
+  "title": "Pricing",
+  "plans": [
+    {
+      "name": "Starter",
+      "audience": "Solo creators",
+      "description": "Scripts, auto assembly, 10 exports/mo",
+      "monthlyPrice": 29,
+      "yearlyPrice": 25,
+      "cta": "Try for free",
+      "popular": false,
+      "features": ["Script builder", "Auto assembly", "10 exports/month", "Basic templates"]
+    },
+    {
+      "name": "Team",
+      "audience": "Teams",
+      "description": "Brand presets, library, 50 exports/mo",
+      "monthlyPrice": 99,
+      "yearlyPrice": 84,
+      "cta": "Start free trial",
+      "popular": true,
+      "features": ["Everything in Starter", "Brand presets", "Team library", "50 exports/month", "Collaboration tools"]
+    },
+    {
+      "name": "Pro",
+      "audience": "Studios",
+      "description": "Priority, higher limits, SSO",
+      "monthlyPrice": 299,
+      "yearlyPrice": 254,
+      "cta": "Contact us",
+      "popular": false,
+      "features": ["Everything in Team", "Unlimited exports", "Priority support", "SSO", "Custom integrations"]
+    }
+  ],
+  "footnote": "*No credit card needed to start. Limits and prices are placeholders."
+}

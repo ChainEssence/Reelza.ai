@@ -1,0 +1,84 @@
+{
+  "hero": {
+    "h1": "Content without friction",
+    "h1_alternatives": [
+      "From idea to post in minutes",
+      "One pipeline for every video"
+    ],
+    "subhead": "Idea → script → visual → publish. One flow. Zero chaos.",
+    "cta_primary": "Watch demo",
+    "cta_secondary": "Documentation",
+    "video_caption": "Watch 60s demo",
+    "features": [
+      "Script builder",
+      "Auto assembly", 
+      "One-click publish"
+    ]
+  },
+  "logos": {
+    "title": "Trusted by teams and creators"
+  },
+  "scenes": {
+    "scene1": {
+      "title": "What slows production",
+      "chips": [
+        {
+          "title": "Fragmented tools",
+          "description": "Scripts, voice, edit, publish in different places."
+        },
+        {
+          "title": "Long cycle", 
+          "description": "Days from idea to post, endless revisions."
+        },
+        {
+          "title": "Hard to scale",
+          "description": "Ops drag the team down instead of growth."
+        }
+      ]
+    },
+    "scene2": {
+      "title": "How it works",
+      "chips": [
+        {
+          "title": "Start",
+          "description": "Write • Find trend • Import link"
+        },
+        {
+          "title": "Script & voice",
+          "description": "Avatar, voice, style"
+        },
+        {
+          "title": "Assemble",
+          "description": "9:16 / 16:9, brand presets"
+        },
+        {
+          "title": "Publish queue",
+          "description": "One-click export"
+        }
+      ]
+    },
+    "scene3": {
+      "title": "Results",
+      "chips": [
+        {
+          "title": "−48%",
+          "description": "production time"
+        },
+        {
+          "title": "×2", 
+          "description": "posts per week"
+        },
+        {
+          "title": "+27%",
+          "description": "engagement"
+        }
+      ]
+    }
+  },
+  "cta": {
+    "title": "Start free — ship your first video in minutes",
+    "subhead": "No credit card needed",
+    "cta_primary": "Try for free",
+    "cta_secondary": "Contact us"
+  }
+}

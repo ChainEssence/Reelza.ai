@@ -1,0 +1,29 @@
+<svg width="320" height="180" viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="180" fill="#F4F4F5"/>
+  
+  <!-- Interface mockup -->
+  <rect x="40" y="30" width="240" height="120" rx="12" fill="white" stroke="#7C3AED" stroke-width="2"/>
+  
+  <!-- Header bar -->
+  <rect x="50" y="40" width="220" height="20" rx="4" fill="#7C3AED"/>
+  <text x="160" y="52" text-anchor="middle" fill="white" font-family="Arial" font-size="10">Reelza.ai</text>
+  
+  <!-- Content areas -->
+  <rect x="60" y="75" width="60" height="30" rx="4" fill="#E5E7EB"/>
+  <rect x="130" y="75" width="60" height="30" rx="4" fill="#E5E7EB"/>
+  <rect x="200" y="75" width="60" height="30" rx="4" fill="#E5E7EB"/>
+  
+  <!-- Generation arrow -->
+  <path d="M160 115 L160 135" stroke="#7C3AED" stroke-width="3" marker-end="url(#arrowhead)"/>
+  
+  <!-- Progress indicator -->
+  <rect x="120" y="120" width="80" height="8" rx="4" fill="#E5E7EB"/>
+  <rect x="120" y="120" width="50" height="8" rx="4" fill="#7C3AED"/>
+  
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" 
+     refX="0" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#7C3AED"/>
+    </marker>
+  </defs>
+</svg>
